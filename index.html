@@ -179,15 +179,41 @@
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Serif+Display:ital@0;1&family=Italiana&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high" />
-<script src="image-slot.js"></script>
+<link rel="preload" href="fonts/cormorant-garamond-normal-400.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" as="image"
+      href="images/hero.webp"
+      imagesrcset="images/hero-mobile.webp 480w, images/hero.webp 854w"
+      imagesizes="(max-width: 980px) 100vw, 50vw" />
+<script src="image-slot.js" defer></script>
 <style>
   @font-face {
+    font-family: 'Cormorant Garamond';
+    font-style: italic;
+    font-weight: 300;
+    font-display: swap;
+    src: url('fonts/cormorant-garamond-italic-300.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: 'Cormorant Garamond';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/cormorant-garamond-normal-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('fonts/jost.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
     font-family: "Hurricane";
-    src: url("fonts/Hurricane-Regular.ttf") format("truetype");
+    src: url("fonts/Hurricane-Regular.woff2") format("woff2"),
+         url("fonts/Hurricane-Regular.ttf") format("truetype");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -230,7 +256,6 @@
     font-size: 16px;
     line-height: 1.55;
     -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
   }
   img { max-width: 100%; display: block; }
   .hero-visual img, .about-visual img, .g-item img {
@@ -1067,7 +1092,14 @@
       </div>
     </div>
     <div class="hero-visual">
-      <img src="images/hero.jpg" alt="Valeria Traverso maquilladora profesional para novias y eventos en Buenos Aires" fetchpriority="high" decoding="async">
+      <picture>
+        <source type="image/webp"
+                srcset="images/hero-mobile.webp 480w, images/hero.webp 854w"
+                sizes="(max-width: 980px) 100vw, 50vw">
+        <img src="images/hero.jpg" alt="Valeria Traverso maquilladora profesional para novias y eventos en Buenos Aires"
+             width="854" height="854"
+             fetchpriority="high" decoding="async">
+      </picture>
     </div>
   </div>
   <div class="wrap hero-marquee">
@@ -1146,7 +1178,12 @@
   <div class="wrap">
     <div class="about-grid">
       <div class="about-visual">
-        <img src="images/portrait.jpg" alt="Valeria Traverso — maquilladora profesional para novias, quinceañeras y eventos en CABA y GBA" loading="lazy" decoding="async">
+        <picture>
+          <source srcset="images/portrait.webp" type="image/webp">
+          <img src="images/portrait.jpg" alt="Valeria Traverso — maquilladora profesional para novias, quinceañeras y eventos en CABA y GBA"
+               width="635" height="847"
+               loading="lazy" decoding="async">
+        </picture>
         <div class="frame"></div>
       </div>
       <div class="about-content">
@@ -1352,7 +1389,6 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 </script>
-
 
 </body>
 </html>
