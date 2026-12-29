@@ -1056,6 +1056,14 @@
   .service { position: relative; cursor: pointer; }
   .service-foot a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
   @media (min-width: 981px) { .t-grid { grid-template-columns: repeat(2, 1fr); } }
+  .nav-sub { position: relative; }
+  .nav-sub > a::before { content: ""; float: right; margin: .35em 0 0 8px; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(45deg); }
+  .nav-sub-menu { position: absolute; top: 100%; left: -18px; padding-top: 14px; visibility: hidden; opacity: 0; transition: opacity .2s, visibility .2s; }
+  .nav-sub:hover .nav-sub-menu, .nav-sub:focus-within .nav-sub-menu { visibility: visible; opacity: 1; }
+  .nav-sub-menu div { display: flex; flex-direction: column; min-width: 230px; padding: 8px 0; background: #f9f4ec; border: 1px solid rgba(90,28,36,.15); box-shadow: 0 12px 30px rgba(58,26,31,.12); }
+  .nav-links .nav-sub-menu a { padding: 10px 18px; white-space: nowrap; }
+  .nav-links .nav-sub-menu a::after { display: none; }
+  .nav-links .nav-sub-menu a:hover { background: #ede1c9; }
 </style>
 <!-- Google tag (gtag.js) — GA4 + Google Ads -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18190849578"></script>
@@ -1085,7 +1093,7 @@
   </a>
   <div class="nav-links">
     <a href="/">Inicio</a>
-    <a href="#servicios">Servicios</a>
+    <div class="nav-sub"><a href="#servicios">Servicios</a><div class="nav-sub-menu"><div><a href="/maquillaje-novias/">Novias</a><a href="/maquillaje-madrinas/">Madrinas y Damas</a><a href="/maquillaje-quinceaneras/">Quinceañeras</a><a href="/maquillaje-eventos-sociales/">Sociales</a></div></div></div>
     <a href="#sobre">Sobre mí</a>
     <a href="#galeria">Galería</a>
     <a href="#testimonios">Testimonios</a>
