@@ -934,7 +934,8 @@
   .services .section-title, .gallery .section-title { white-space: normal; }
   @media (min-width: 981px) { .service-grid { grid-template-columns: repeat(3, 1fr); } }
   .nav-sub { position: relative; }
-  .nav-sub > a::before { content: ""; float: right; margin: .35em 0 0 8px; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(45deg); }
+  .nav-sub > a { display: flex; align-items: center; }
+  .nav-sub > a::before { content: ""; order: 1; margin: 0 0 3px 8px; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(45deg); }
   .nav-sub-menu { position: absolute; top: 100%; left: -18px; padding-top: 14px; visibility: hidden; opacity: 0; transition: opacity .2s, visibility .2s; }
   .nav-sub:hover .nav-sub-menu, .nav-sub:focus-within .nav-sub-menu { visibility: visible; opacity: 1; }
   .nav-sub-menu div { display: flex; flex-direction: column; min-width: 230px; padding: 8px 0; background: #f9f4ec; border: 1px solid rgba(90,28,36,.15); box-shadow: 0 12px 30px rgba(58,26,31,.12); }
