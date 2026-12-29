@@ -39,7 +39,10 @@
 {
   "@context": "https://schema.org",
   "@type": "BeautySalon",
+  "@id": "https://valetmakeup.com.ar/#business",
   "name": "Valet MakeUp",
+  "inLanguage": "es-AR",
+  "founder": {"@id": "https://valetmakeup.com.ar/#valeria"},
   "description": "Maquilladora profesional para novias, quinceañeras, madrinas y eventos sociales en CABA y GBA.",
   "url": "https://valetmakeup.com.ar",
   "image": "https://valetmakeup.com.ar/images/hero.jpg",
@@ -50,11 +53,7 @@
     "addressRegion": "Buenos Aires",
     "addressCountry": "AR"
   },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": -34.6037,
-    "longitude": -58.3816
-  },
+  "hasMap": "https://share.google/RevyEJArbkZ9zkd4W",
   "areaServed": [
     {"@type": "City", "name": "Ciudad Autónoma de Buenos Aires"},
     {"@type": "AdministrativeArea", "name": "Gran Buenos Aires"}
@@ -69,15 +68,19 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
+          "@id": "https://valetmakeup.com.ar/maquillaje-novias/#service",
           "name": "Maquillaje para novias",
-          "description": "Diseño de look personalizado para el día del evento. Incluye prueba y entrevista previa. Productos premium de larga duración."
+          "url": "https://valetmakeup.com.ar/maquillaje-novias/",
+          "description": "Diseño de look personalizado para el día del evento. Prueba y entrevista previa opcionales, como adicional. Productos premium de larga duración."
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
+          "@id": "https://valetmakeup.com.ar/maquillaje-madrinas/#service",
           "name": "Maquillaje para madrinas y damas de honor",
+          "url": "https://valetmakeup.com.ar/maquillaje-madrinas/",
           "description": "Maquillaje coordinado con la estética general del evento para madrinas, damas de honor y acompañantes."
         }
       },
@@ -85,15 +88,19 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
+          "@id": "https://valetmakeup.com.ar/maquillaje-quinceaneras/#service",
           "name": "Maquillaje para quinceañeras",
-          "description": "Maquillaje adaptado a todas las personalidades para que el cumpleaños de 15 sea inolvidable. Incluye prueba y entrevista previa."
+          "url": "https://valetmakeup.com.ar/maquillaje-quinceaneras/",
+          "description": "Maquillaje adaptado a todas las personalidades para que el cumpleaños de 15 sea inolvidable. Prueba y entrevista previa opcionales, como adicional."
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
+          "@id": "https://valetmakeup.com.ar/maquillaje-eventos-sociales/#service",
           "name": "Maquillaje para eventos sociales",
+          "url": "https://valetmakeup.com.ar/maquillaje-eventos-sociales/",
           "description": "Maquillaje personalizado según el tipo de evento, acorde a vestuario, accesorios y estilo personal."
         }
       }
@@ -111,11 +118,16 @@
 }
 </script>
 
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","@id":"https://valetmakeup.com.ar/#website","url":"https://valetmakeup.com.ar/","name":"Valet MakeUp","inLanguage":"es-AR","publisher":{"@id":"https://valetmakeup.com.ar/#business"}}
+</script>
+
 <!-- JSON-LD: Person (Valeria Traverso) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://valetmakeup.com.ar/#valeria",
   "name": "Valeria Traverso",
   "jobTitle": "Maquilladora profesional",
   "worksFor": {
@@ -141,7 +153,7 @@
       "name": "¿En qué zonas de Buenos Aires trabajás?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Trabajo en toda la Ciudad Autónoma de Buenos Aires (CABA) y el Gran Buenos Aires (GBA). Me traslado hasta el domicilio, salón o lugar del evento donde lo necesites."
+        "text": "Trabajo en toda la Ciudad Autónoma de Buenos Aires (CABA) y el Gran Buenos Aires (GBA). Me traslado hasta el domicilio, salón o lugar del evento donde lo necesitás."
       }
     },
     {
@@ -162,18 +174,18 @@
     },
     {
       "@type": "Question",
-      "name": "¿Cómo reservo mi fecha?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Podés contactarme directamente por WhatsApp al +54 11 7238-5247 o por Instagram @valetmakeup. Te recomiendo reservar con anticipación, especialmente para fechas de casamientos o fines de semana."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "¿Hacés maquillaje para grupos (madrinas, damas de honor)?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Sí, ofrezco servicio completo para grupos: novias, madrinas, damas de honor y familiares. Coordino los looks para que haya armonía estética en todo el cortejo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo reservo mi fecha?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Podés escribirme por WhatsApp o por Instagram @valetmakeup. Te recomiendo reservar con anticipación, especialmente para fines de semana y fechas de casamientos."
       }
     }
   ]
@@ -916,7 +928,7 @@
     font-weight: 500;
   }
   .footer ul { list-style: none; padding: 0; margin: 0; }
-  .footer li { margin-bottom: 10px; }
+  .footer li { margin-bottom: 10px; overflow-wrap: anywhere; }
   .footer a {
     font-size: 14px;
     color: rgba(237,225,201,0.7);
@@ -1024,6 +1036,7 @@
   @media (max-width: 980px) {
     .wrap, .nav, .hero { padding-left: 24px; padding-right: 24px; }
     .nav-links { display: none; }
+    .about { overflow-x: clip; }
     .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 56px; }
     .section-head { grid-template-columns: 1fr; gap: 20px; margin-bottom: 56px; }
     .service-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
@@ -1038,7 +1051,7 @@
     .t-grid { grid-template-columns: 1fr; }
     .gallery-grid { column-count: 2; column-gap: 12px; }
     .g-item { margin-bottom: 12px; }
-    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .section { padding: 90px 0; }
   }
 </style>
@@ -1082,7 +1095,7 @@
 <section class="hero">
   <div class="hero-grid">
     <div class="hero-text">
-      <h1 style="color: rgb(152, 58, 58);">Maquilladora Profesional</h1>
+      <h1 style="color: rgb(152, 58, 58);">Maquilladora profesional en Buenos Aires</h1>
       <p class="lead">Maquillaje para novias, madrinas, quinceañeras y eventos sociales. Una mirada delicada, técnicas profesionales y productos profesionales para que tu día sea inolvidable.</p>
       <div class="hero-ctas">
         <a href="#contacto" class="btn btn-primary">Agendar prueba
@@ -1126,8 +1139,7 @@
 </h3>
         <p>Diseño de look personalizado para el día del evento. Maquillaje con productos premium y de larga duración.
 *Adicional prueba y entrevista.</p>
-        <div class="service-foot"><span>
-</span><span>
+        <div class="service-foot"><span><a href="/maquillaje-novias/" aria-label="Maquillaje para novias: más información">Más información →</a></span><span>
 </span></div>
       </article>
       <article class="service">
@@ -1137,8 +1149,7 @@
 </span>
         <h3>Madrinas y Damas</h3>
         <p>Maquillaje para madrinas, damas de honor y personas extras que acompañen en ese momento especial. Coordinado con la estética general del evento.</p>
-        <div class="service-foot"><span>
-</span><span>
+        <div class="service-foot"><span><a href="/maquillaje-madrinas/" aria-label="Maquillaje para madrinas y damas de honor: más información">Más información →</a></span><span>
 </span></div>
       </article>
       <article class="service">
@@ -1152,8 +1163,7 @@
 
 
 *Adicional prueba y entrevista.</p>
-        <div class="service-foot"><span>
-</span><span>
+        <div class="service-foot"><span><a href="/maquillaje-quinceaneras/" aria-label="Maquillaje para quinceañeras: más información">Más información →</a></span><span>
 </span></div>
       </article>
       <article class="service">
@@ -1166,8 +1176,7 @@
         <p>Personalizados según el evento que sea, acorde a vestuario, accesorios y estilo.
 
 </p>
-        <div class="service-foot"><span>
-</span><span>
+        <div class="service-foot"><span><a href="/maquillaje-eventos-sociales/" aria-label="Maquillaje para eventos sociales: más información">Más información →</a></span><span>
 </span></div>
       </article>
     </div>
@@ -1274,6 +1283,9 @@
         </div>
       </article>
     </div>
+    <div class="gallery-cta">
+      <a href="https://share.google/RevyEJArbkZ9zkd4W" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" style="color:var(--wine);border-color:var(--wine)">Reseñas en Google</a>
+    </div>
   </div>
 </section>
 
@@ -1343,10 +1355,10 @@
     <div>
       <h4>Servicios</h4>
       <ul>
-        <li><a href="#servicios">Novias</a></li>
-        <li><a href="#servicios">Madrinas y Damas</a></li>
-        <li><a href="#servicios">Quinceañeras</a></li>
-        <li><a href="#servicios">Sociales</a></li>
+        <li><a href="/maquillaje-novias/">Novias</a></li>
+        <li><a href="/maquillaje-madrinas/">Madrinas y Damas</a></li>
+        <li><a href="/maquillaje-quinceaneras/">Quinceañeras</a></li>
+        <li><a href="/maquillaje-eventos-sociales/">Sociales</a></li>
       </ul>
     </div>
     <div>
@@ -1359,6 +1371,7 @@
             @valetmakeup
           </a>
         </li>
+        <li><a href="https://share.google/RevyEJArbkZ9zkd4W" target="_blank" rel="noopener noreferrer">Reseñas en Google</a></li>
         <li><a href="mailto:valeria.traverso@valetmakeup.com.ar">valeria.traverso@valetmakeup.com.ar</a></li>
         <li>Buenos Aires · Argentina</li>
       </ul>
@@ -1389,6 +1402,18 @@
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+
+  // Medición: cada clic a WhatsApp se envía a GA4 como consulta (generate_lead)
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href*="wa.me/"]');
+    if (!link) return;
+    gtag('event', 'generate_lead', {
+      send_to: 'G-P7D85V2B7Z',
+      method: 'whatsapp',
+      servicio: 'General',
+      ubicacion: link.classList.contains('wa-float') ? 'flotante' : (link.closest('section, footer')?.id || 'footer')
+    });
+  });
 </script>
 
 </body>

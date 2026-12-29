@@ -2,8 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://valetmakeup.com.ar/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://valetmakeup.com.ar/maquillaje-novias/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://valetmakeup.com.ar/maquillaje-madrinas/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://valetmakeup.com.ar/maquillaje-quinceaneras/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://valetmakeup.com.ar/maquillaje-eventos-sociales/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>
